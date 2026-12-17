@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012655-C775-DirectedRamseyThresholdsForThreeAndFourVertexTournaments",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eb996fa06efad3e5a474d520542038ce46a77ff9b559f0ddec896a1963995f57",
+      "source": {
+        "revision": "fb4130d1a111be18f7d1059d7baf43d09b57112e",
+        "path": "README.md",
+        "sha256": "e95af2809f07eb9b7e5f03d2cb8c2cc93b5253ae2c95fcaa6eebee3a174c5fce",
+        "authors": [
+          "Paul Erdős",
+          "Richard Rado"
+        ],
+        "locator": "Erdős and Rado (1967), p. 624, the exact powers of two for tournament orders up to four, first paragraph after Theorem 1.",
+        "prior_credit": "Erdős and Rado listed both exact values in 1967 and proved the three-vertex case in 1956. The tournament upper bound is due to Richard Stearns. Bermond proved the equivalence with the directed graph formulation and listed both values."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact thresholds for an independent pair versus a transitive tournament on three or four vertices are $k(2,3)=4$ and $k(2,4)=8$.",
+          "title": "Exact directed Ramsey thresholds for an independent pair or a transitive tournament on three or four vertices",
+          "value": "The equalities express both the finite forcing guarantee and the existence of smaller graphs that avoid both configurations."
+        },
+        "zh": {
+          "statement": "二顶点独立集或三、四顶点传递竞赛图的精确阈值分别是 $k(2,3)=4$ 和 $k(2,4)=8$。",
+          "title": "二顶点独立集或三、四顶点传递竞赛图的精确有向 Ramsey 阈值",
+          "value": "这两个等式同时表达有限阶数的必现结论，以及更小阶数下同时避开两种结构的反例。"
+        }
+      }
+    }
+  }
 }
